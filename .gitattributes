@@ -1,0 +1,54 @@
+# Encrypt the repository
+# Remove/modify this line if the repository is meant to be open-source
+*.* filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
+
+* text=auto
+
+# git config
+.gitattributes  text
+.gitignore      text
+.gitconfig      text
+.editorconfig   text
+
+# misc config
+*.access        text
+*.password      text
+*.example       text
+*.yaml          text
+*.yml           text
+*.json          text
+*.properties    text
+
+# source code
+*.groovy        text
+*.xml           text
+*.htm           text
+*.html          text
+*.xsl           text
+*.txt           text
+*.ini           text
+*.py            text
+*.rb            text
+*.sql           text
+*.sh            text
+*.bat           text
+*.tf            text
+*.hcl           text
+*.tfvars        text
+Jenkinsfile     text
+
+# Documentation
+*.md            text
+NOTICE          text
+LICENSE         text
+CODEOWNERS      text
+AUTHORS         text
+
+# binaries
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.ico           binary
+*.jar           binary
